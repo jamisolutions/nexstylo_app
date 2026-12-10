@@ -1,0 +1,49 @@
+name: nexstylo
+description: "NEXSTYLO — premium fashion e-commerce (Phase 1 frontend)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management
+  provider: ^6.1.2
+
+  # Local persistence for cart / wishlist / orders
+  shared_preferences: ^2.3.2
+
+  # Indian currency + date formatting
+  intl: ^0.20.2
+  image_picker: ^1.2.3
+  video_player: ^2.11.1
+  http: ^1.6.0
+  flutter_secure_storage: ^11.2.0
+  webview_flutter: ^4.14.1
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/images/products/
+    - assets/images/banners/
+    - assets/images/categories/
+    - assets/images/reviews/
+    - assets/images/size_guide/
+    - assets/images/logo/
+    - assets/images/profile/
+    - assets/images/auth/
+    - assets/icons/
